@@ -1,0 +1,109 @@
+
+:root {
+  --bg-dark: #0b0c10;
+  --neon: #00ff66;
+  --muted: #aaaaaa;
+  --card-bg: #1f2833;
+  --white: #ffffff;
+  --shadow: #00ff66(0, 255, 242, 0.3);
+}
+
+body {
+  background: var(--bg-dark);
+  color: var(--white);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.card-intern {
+  background: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 0 25px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.card-intern:hover {
+  box-shadow: 0 0 35px var(--neon);
+  transform: translateY(-5px);
+}
+
+h4.glow {
+  color: var(--neon);
+  text-shadow: 0 0 10px var(--neon);
+  font-weight: 600;
+}
+
+
+.form-control {
+  background: transparent;
+  border: 1px solid var(--muted);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 10px 12px;
+  transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #888;
+}
+
+.form-control:focus {
+  border-color: var(--neon);
+  box-shadow: 0 0 10px var(--shadow);
+  outline: none;
+}
+
+.form-label {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+
+.btn-neon {
+  background: var(--neon);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px var(--shadow);
+}
+
+.btn-neon:hover {
+  background: transparent;
+  color: var(--neon);
+  border: 1px solid var(--neon);
+  box-shadow: 0 0 20px var(--neon);
+}
+
+
+.muted {
+  color: var(--muted);
+}
+
+a {
+  color: var(--neon);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-shadow: 0 0 10px var(--neon);
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card-intern {
+  animation: fadeIn 0.8s ease forwards;
+}

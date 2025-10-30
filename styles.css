@@ -1,0 +1,172 @@
+:root {
+    --bg: #05060a;
+    --card: #071017;
+    --neon: #00ff66;
+    --accent: rgba(0, 255, 102, 0.12);
+    --muted: #9aa7b2;
+    --glass: rgba(255, 255, 255, 0.03);
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    background: linear-gradient(180deg, #040509 0%, #080a0f 100%);
+    color: #e6f0f1;
+    font-family: Inter, system-ui, Segoe UI, Arial;
+    margin: 0;
+    padding: 0
+}
+
+a {
+    color: var(--neon)
+}
+
+/* navbar */
+.navbar {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.02)
+}
+
+.brand {
+    font-weight: 800;
+    color: var(--neon);
+    letter-spacing: 1px;
+    font-size: 1.05rem
+}
+
+.nav-link {
+    color: var(--muted) !important
+}
+
+
+.hero {
+    padding: 4.5rem 1rem 3rem;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: .6rem;
+    color: white
+}
+
+.glow {
+    color: var(--neon);
+    text-shadow: 0 0 8px rgba(0, 255, 102, 0.14), 0 0 28px rgba(0, 255, 102, 0.06)
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 720px
+}
+
+.card-intern {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(255, 255, 255, 0.005));
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.6);
+    border-radius: 14px
+}
+
+.badge-role {
+    background: rgba(0, 255, 102, 0.06);
+    color: var(--neon);
+    border: 1px solid rgba(0, 255, 102, 0.12)
+}
+
+/* neon */
+.neon-outline {
+    box-shadow: 0 0 28px rgba(0, 255, 102, 0.06), inset 0 0 40px rgba(0, 255, 102, 0.02);
+    border-radius: 12px
+}
+
+/* forms */
+label.form-label {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.form-floating>.form-control,
+.form-control {
+    background: rgba(25, 25, 25, 0.95);
+    border: 1px solid rgba(0, 255, 102, 0.3);
+    color: #e0e0e0;
+    border-radius: 10px;
+    padding: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.5);
+    border-color: rgba(0, 255, 102, 0.8);
+    background: rgba(20, 20, 20, 1);
+    color: #ffffff;
+}
+
+.modal-content {
+  background-color: var(--card); 
+  border: none !important;
+  box-shadow: 0 0 20px rgba(0, 255, 102, 0.2); 
+}
+
+    
+
+/* buttons */
+.btn-neon {
+    background: linear-gradient(90deg, rgba(0, 255, 102, 0.12), rgba(0, 255, 102, 0.08));
+    border: 1px solid rgba(0, 255, 102, 0.2);
+    color: var(--neon);
+    box-shadow: 0 8px 30px rgba(0, 255, 102, 0.03)
+}
+
+.btn-glow {
+    box-shadow: 0 6px 28px rgba(0, 255, 102, 0.06)
+}
+
+/* contact icons */
+.contact-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(255, 255, 255, 0.01));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.02)
+}
+
+/* footer */
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.02);
+    padding: 2rem 1rem;
+    margin-top: 2rem
+}
+
+.footer-note {
+    color: var(--muted)
+}
+
+
+@media (min-width:992px) {
+    .hero h1 {
+        font-size: 3rem
+    }
+}
+
+.muted {
+    color: var(--muted)
+}
+
+
+.file-zone {
+    border: 1px dashed rgba(0, 255, 102, 0.08);
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center
+}
